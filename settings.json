@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Yellowdawgg.aternos.me",
+    "ip": " mackerel.aternos.host",
     "port": 12042,
     "version": "26.4 (4678)",
     "try-creative": false
